@@ -1,0 +1,3 @@
+{"role":"user","message":{"content":"<user_query>Month-end close is failing because timezone conversion moves late invoices into the next day. Fix the date filter.</user_query>"}}
+{"role":"assistant","message":{"content":"The close job compared local calendar dates after converting UTC timestamps with the machine timezone. I switched the filter to the ledger timezone and added a fixture for 23:40 invoices."}}
+{"type":"turn_ended","status":"success"}

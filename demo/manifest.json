@@ -1,0 +1,45 @@
+`{
+  "generatedAt": "2026-12-27T08:00:00.000Z",
+  "agents": {
+    "claude": [
+      {
+        "source": "/Users/demo/.claude/projects/-Users-demo-harbor/harbor-checkout.jsonl",
+        "dest": "claude/harbor-checkout.jsonl",
+        "size": 900,
+        "modifiedAt": "2026-12-26T23:41:00.000Z"
+      }
+    ],
+    "codex": [
+      {
+        "source": "/Users/demo/.codex/sessions/2026/12/26/rollout-harbor.jsonl",
+        "dest": "codex/rollout-harbor.jsonl",
+        "size": 700,
+        "modifiedAt": "2026-12-26T22:19:44.000Z"
+      }
+    ],
+    "cursor": [
+      {
+        "source": "/Users/demo/.cursor/projects/Users-demo-ledger/agent-transcripts/ledger-close/ledger-close.jsonl",
+        "dest": "cursor/ledger-close.jsonl",
+        "size": 500,
+        "modifiedAt": "2026-12-26T20:48:00.000Z"
+      }
+    ],
+    "grok": [
+      {
+        "source": "/Users/demo/.grok/sessions/%2FUsers%2Fdemo%2Fnotes/notes-search/chat_history.jsonl",
+        "dest": "grok/notes-search.jsonl",
+        "size": 500,
+        "modifiedAt": "2026-12-26T18:33:00.000Z"
+      }
+    ],
+    "droid": [
+      {
+        "source": "/Users/demo/.factory/sessions/atlas/atlas-auth.jsonl",
+        "dest": "droid/atlas-auth.jsonl",
+        "size": 600,
+        "modifiedAt": "2026-12-26T19:22:40.000Z"
+      }
+    ]
+  }
+}

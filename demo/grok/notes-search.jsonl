@@ -1,0 +1,2 @@
+{"type":"user","content":"<user_query>Search is ranking archived notes above active ones. Make recency and archive state part of the score.</user_query>"}
+{"type":"assistant","content":"Archived notes now take a ranking penalty, and active notes from the last seven days get a recency boost. The change is local and uncommitted."}

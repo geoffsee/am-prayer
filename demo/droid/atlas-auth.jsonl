@@ -1,0 +1,3 @@
+{"type":"session_start","timestamp":"2026-12-26T19:05:00.000Z","cwd":"/Users/demo/atlas","title":"Rotate the staging auth secret without downtime"}
+{"type":"message","timestamp":"2026-12-26T19:05:12.000Z","message":{"role":"user","content":"Rotate the staging auth secret without downtime. Keep the previous secret valid for one hour."}}
+{"type":"message","timestamp":"2026-12-26T19:22:40.000Z","message":{"role":"assistant","content":"Staging now accepts the current and previous secret during a one-hour overlap. The overlap window is coded; the deploy note still needs to be written before the rotation."}}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Configs Registry",
+  "type": "object",
+  "required": ["agents"],
+  "properties": {
+    "description": { "type": "string" },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "format", "envVars", "paths", "implementedInLoader"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "format": { "type": "string", "enum": ["jsonl", "json", "sqlite", "markdown"] },
+          "envVars": { "type": "array", "items": { "type": "string" } },
+          "paths": {
+            "type": "object",
+            "properties": {
+              "default": { "type": "array", "items": { "type": "string" } },
+              "macos": { "type": "array", "items": { "type": "string" } },
+              "linux": { "type": "array", "items": { "type": "string" } }
+            },
+            "additionalProperties": false
+          },
+          "implementedInLoader": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

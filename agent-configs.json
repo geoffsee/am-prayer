@@ -1,0 +1,321 @@
+{
+  "$schema": "./agent-configs.schema.json",
+  "description": "Registry of local coding-agent session storage paths, environment overrides, and transcript formats.",
+  "agents": [
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "format": "jsonl",
+      "envVars": ["CLAUDE_CONFIG_DIR"],
+      "paths": {
+        "default": ["~/.claude/projects/<project-slug>/*.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex CLI",
+      "format": "jsonl",
+      "envVars": ["CODEX_HOME"],
+      "paths": {
+        "default": ["~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "format": "jsonl",
+      "envVars": [],
+      "paths": {
+        "default": ["~/.cursor/projects/<project-slug>/agent-transcripts/<session-id>/<session-id>.jsonl"],
+        "macos": ["~/Library/Application Support/Cursor/User/workspaceStorage/*/state.vscdb"],
+        "linux": ["~/.config/Cursor/User/workspaceStorage/*/state.vscdb"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "droid",
+      "name": "Factory Droid",
+      "format": "jsonl",
+      "envVars": ["FACTORY_HOME"],
+      "paths": {
+        "default": ["~/.factory/sessions/<workspace-slug>/*.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "agy",
+      "name": "Antigravity CLI",
+      "format": "jsonl",
+      "envVars": [],
+      "paths": {
+        "default": ["~/.gemini/antigravity-cli/brain/<conversation-id>/.system_generated/logs/transcript.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "grok",
+      "name": "Grok CLI",
+      "format": "jsonl",
+      "envVars": ["GROK_HOME"],
+      "paths": {
+        "default": ["~/.grok/sessions/<url-encoded-workspace>/<session-id>/chat_history.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "junie",
+      "name": "JetBrains Junie",
+      "format": "jsonl",
+      "envVars": [],
+      "paths": {
+        "default": ["~/.junie/sessions/<session-id>/events.jsonl"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes Agent",
+      "format": "sqlite",
+      "envVars": ["HERMES_HOME"],
+      "paths": {
+        "default": ["~/.hermes/state.db"]
+      },
+      "implementedInLoader": true
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "format": "markdown",
+      "envVars": [],
+      "paths": {
+        "default": ["<repo>/.aider.chat.history.md"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "amp",
+      "name": "Sourcegraph Amp",
+      "format": "json",
+      "envVars": ["AMP_DATA_DIR", "XDG_DATA_HOME"],
+      "paths": {
+        "default": ["~/.local/share/amp/threads/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT Desktop / Export",
+      "format": "json",
+      "envVars": [],
+      "paths": {
+        "macos": ["~/Library/Application Support/com.openai.chat/"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "clawdbot",
+      "name": "Clawdbot",
+      "format": "jsonl",
+      "envVars": ["CLAWDBOT_HOME"],
+      "paths": {
+        "default": ["~/.clawdbot/sessions/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "cline",
+      "name": "Cline (VS Code)",
+      "format": "json",
+      "envVars": [],
+      "paths": {
+        "macos": ["~/Library/Application Support/Code/User/globalStorage/saoudrizwan.claude-dev/tasks/*/api_conversation_history.json"],
+        "linux": ["~/.config/Code/User/globalStorage/saoudrizwan.claude-dev/tasks/*/api_conversation_history.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "codebuff",
+      "name": "Codebuff",
+      "format": "json",
+      "envVars": ["CODEBUFF_HOME"],
+      "paths": {
+        "default": ["~/.config/manicode/sessions/*.json", "~/.codebuff/sessions/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "continue_dev",
+      "name": "Continue.dev",
+      "format": "json",
+      "envVars": ["CONTINUE_GLOBAL_DIR"],
+      "paths": {
+        "default": ["~/.continue/sessions/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot Chat (VS Code)",
+      "format": "json",
+      "envVars": [],
+      "paths": {
+        "macos": ["~/Library/Application Support/Code/User/workspaceStorage/*/chatSessions/*.json"],
+        "linux": ["~/.config/Code/User/workspaceStorage/*/chatSessions/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "copilot_cli",
+      "name": "GitHub Copilot CLI",
+      "format": "jsonl",
+      "envVars": ["COPILOT_HOME"],
+      "paths": {
+        "default": ["~/.copilot/session-state/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "crush",
+      "name": "Charm Crush",
+      "format": "sqlite",
+      "envVars": ["CRUSH_DATA_DIR"],
+      "paths": {
+        "default": ["<repo>/.crush/crush.db", "~/.local/share/crush/crush.db"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "devin",
+      "name": "Devin CLI",
+      "format": "jsonl",
+      "envVars": ["DEVIN_HOME"],
+      "paths": {
+        "default": ["~/.devin/sessions/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini CLI",
+      "format": "json",
+      "envVars": ["GEMINI_CLI_HOME"],
+      "paths": {
+        "default": ["~/.gemini/tmp/<project-hash>/chats/session-*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "goose",
+      "name": "Block Goose",
+      "format": "sqlite",
+      "envVars": ["GOOSE_HOME", "XDG_DATA_HOME"],
+      "paths": {
+        "default": ["~/.local/share/goose/sessions/sessions.db", "~/.local/share/goose/sessions/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi CLI",
+      "format": "jsonl",
+      "envVars": ["KIMI_HOME"],
+      "paths": {
+        "default": ["~/.kimi/sessions/*/*/context.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "muse",
+      "name": "Muse",
+      "format": "jsonl",
+      "envVars": [],
+      "paths": {
+        "default": ["~/.muse/sessions/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "omp",
+      "name": "Oh My Pi (omp)",
+      "format": "jsonl",
+      "envVars": ["OMP_HOME"],
+      "paths": {
+        "default": ["~/.omp/agent/sessions/*/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "format": "jsonl",
+      "envVars": ["OPENCLAW_HOME"],
+      "paths": {
+        "default": ["~/.openclaw/agents/*/sessions/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "format": "sqlite",
+      "envVars": ["XDG_DATA_HOME"],
+      "paths": {
+        "default": ["~/.local/share/opencode/opencode.db", "~/.local/share/opencode/storage/session/*/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "format": "json",
+      "envVars": ["OPENHANDS_HOME"],
+      "paths": {
+        "default": ["~/.openhands/sessions/*/events/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "pi_agent",
+      "name": "Pi Coding Agent",
+      "format": "jsonl",
+      "envVars": ["PI_CODING_AGENT_DIR"],
+      "paths": {
+        "default": ["~/.pi/agent/sessions/*/*.jsonl"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen Code CLI",
+      "format": "json",
+      "envVars": ["QWEN_HOME"],
+      "paths": {
+        "default": ["~/.qwen/tmp/<project-hash>/chats/session-*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "vibe",
+      "name": "Mistral Vibe",
+      "format": "json",
+      "envVars": ["VIBE_HOME"],
+      "paths": {
+        "default": ["~/.vibe/logs/session/*.json"]
+      },
+      "implementedInLoader": false
+    },
+    {
+      "id": "zcode",
+      "name": "Zed / ZCode",
+      "format": "sqlite",
+      "envVars": [],
+      "paths": {
+        "macos": ["~/Library/Application Support/Zed/threads/threads.db"],
+        "linux": ["~/.local/share/zed/threads/threads.db"]
+      },
+      "implementedInLoader": false
+    }
+  ]
+}

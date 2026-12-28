@@ -4,6 +4,7 @@
   "description": "Local-first continuity for people who code with many agents. Carry session history and live git state forward so the next sitting continues the same thread.",
   "license": "MIT",
   "type": "module",
+  "repository": "https://github.com/geoffsee/am-prayer",
   "bin": {
     "am-prayer": "./bin/am-prayer.js",
     "morning-briefing": "./bin/am-prayer.js"

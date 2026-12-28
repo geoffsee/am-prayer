@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "agent": "droid",
+  "sessionId": "2c648ec8-8fce-436b-a244-cf6922615ea4",
+  "title": "write tests for the cache invalidation path",
+  "project": "/workspace/sample-2",
+  "startedAt": "2026-11-30T21:23:32.866Z",
+  "updatedAt": "2026-11-30T21:23:37.066Z",
+  "metadata": {
+    "source": "droid",
+    "workspace": "/workspace/sample-2"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "write tests for the cache invalidation path",
+      "timestamp": 1796073812866
+    },
+    {
+      "role": "assistant",
+      "content": "I’ll inspect the relevant code and make a focused change for: write tests for the cache invalidation path.",
+      "timestamp": 1796073814066
+    },
+    {
+      "role": "assistant",
+      "content": "The behavior is covered by a small implementation update and a regression fixture. The generated conversation is synthetic test data.",
+      "timestamp": 1796073817066
+    }
+  ]
+}

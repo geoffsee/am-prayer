@@ -1,0 +1,3 @@
+{"type":"user","cwd":"/Users/demo/harbor","gitBranch":"feat/checkout-retry","timestamp":"2026-12-26T21:14:00.000Z","message":{"content":"The checkout retry is still dropping the idempotency key after a 409. Trace the worker and keep the original key."}}
+{"type":"assistant","timestamp":"2026-12-26T21:18:22.000Z","message":{"content":"The worker rebuilds the request after a 409 and generates a new idempotency key. I patched retryCheckout to reuse the original key and added a regression around the 409 path."}}
+{"type":"system","subtype":"away_summary","timestamp":"2026-12-26T23:41:00.000Z","content":"Checkout retry now reuses the idempotency key. Next: run the payment worker tests and commit the uncommitted retryCheckout change."}
