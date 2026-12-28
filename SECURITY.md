@@ -6,7 +6,7 @@ Agent transcripts can contain source code, private paths, and secrets that were 
 
 - Session discovery is local filesystem access.
 - Git inspection is read-only.
-- Raw transcripts are not uploaded to an AM Prayer service.
+- Raw transcripts are not uploaded to an am-prayer service.
 
 ## Reporting
 

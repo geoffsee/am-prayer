@@ -1,19 +1,19 @@
-# AM Prayer
+# am-prayer
 
 Continuity, *undaunted*.
 
-AM Prayer is a local-first continuity CLI and terminal UI for people who code with many agents. It carries session histories and live `git status` forward, so the next sitting continues from the same thread.
+am-prayer is a local-first continuity CLI and terminal UI for people who code with many agents. It carries session histories and live `git status` forward, so the next sitting continues from the same thread.
 
 The open-source product grew out of the `morning-briefing` prototype: OpenTUI, `@di-framework/ai`, and a registry of local agent session stores.
 
 ## Why it exists
 
-Claude Code, Codex, Cursor, Factory Droid, Antigravity, Grok, Junie, and Hermes each keep their own history. AM Prayer holds those sessions as one thread across projects, so the next sitting continues the same work.
+Claude Code, Codex, Cursor, Factory Droid, Antigravity, Grok, Junie, and Hermes each keep their own history. am-prayer holds those sessions as one thread across projects, so the next sitting continues the same work.
 
 - Session transcripts stay on your machine.
 - The instant timeline needs no model call.
 - AI briefings reuse a coding-agent subscription you already have, defaulting to `codex:subscription`.
-- While a TUI briefing is running, AM Prayer shows the prayer of the day from `PRAYER_API_URL` (`GET /api/prayer/today`, default `http://localhost:5173`). If that request fails, the wait screen shows a spinner until the brief is ready.
+- While a TUI briefing is running, am-prayer shows the prayer of the day from `PRAYER_API_URL` (`GET /api/prayer/today`, default `http://localhost:5173`). If that request fails, the wait screen shows a spinner until the brief is ready.
 
 ## Install
 
@@ -84,7 +84,7 @@ bun run site
 
 ## Privacy
 
-AM Prayer reads local agent logs and git metadata. It does not run a hosted transcript store. See [PRIVACY.md](./PRIVACY.md) and [SECURITY.md](./SECURITY.md).
+am-prayer reads local agent logs and git metadata. It does not run a hosted transcript store. See [PRIVACY.md](./PRIVACY.md) and [SECURITY.md](./SECURITY.md).
 
 ## License
 

@@ -1,6 +1,6 @@
 # Contributing
 
-AM Prayer is an open-source CLI. Keep changes local-first, tested, and honest about what leaves the machine.
+am-prayer is an open-source CLI. Keep changes local-first, tested, and honest about what leaves the machine.
 
 ## Setup
 

@@ -118,7 +118,7 @@ export function BriefingView({
           </box>
         ) : (
           <text fg="#8B949E">
-            Press [b] to run a full AM Prayer briefing via {routeLabel}, or [r] to deep-dive the selected project.
+            Press [b] to run a full am-prayer briefing via {routeLabel}, or [r] to deep-dive the selected project.
           </text>
         )}
       </box>

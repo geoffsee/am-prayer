@@ -137,7 +137,7 @@ if (args.includes("--brief")) {
     auth: result.auth,
     model: result.model,
   });
-  console.log(`\n=== AM Prayer (${result.targetLabel}) via ${route} ===\n`);
+  console.log(`\n=== am-prayer (${result.targetLabel}) via ${route} ===\n`);
   console.log(result.markdown);
   process.exit(0);
 }

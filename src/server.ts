@@ -34,4 +34,4 @@ const server = Bun.serve({
   },
 });
 
-console.log(`AM Prayer Pages preview listening on ${server.url}`);
+console.log(`am-prayer Pages preview listening on ${server.url}`);

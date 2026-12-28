@@ -13,7 +13,7 @@ export function Waitlist({
   return (
     <section className="waitlist">
       <div>
-        <p className="eyebrow">Team edition</p>
+        <p className="section-label"><span className="rule" /><span>Team edition</span></p>
         <h2>Keep the CLI free. Tell us if a shared thread would help a team.</h2>
         <p>
           The open-source CLI is the product. A later team edition would add shared
@@ -21,7 +21,7 @@ export function Waitlist({
           choose to share a brief.
         </p>
       </div>
-      <div className="waitlist-card">
+      <div className="waitlist-card glass">
         {discussionsUrl ? (
           <>
             <p>
@@ -57,15 +57,15 @@ export function Pricing() {
   return (
     <main>
       <section className="hero compact">
-        <p className="eyebrow">Pricing</p>
+        <p className="section-label"><span className="rule" /><span>Pricing</span></p>
         <h1>Continuity stays free.</h1>
         <p className="lede">
-          AM Prayer is open source. You already pay the agent vendors. The thread of the
+          am-prayer is open source. You already pay the agent vendors. The thread of the
           work stays on your machine, with no second meter on top.
         </p>
       </section>
       <section className="grid two">
-        <article className="price">
+        <article className="price glass">
           <h2>Open Source</h2>
           <p className="amount">$0</p>
           <ul>
@@ -76,7 +76,7 @@ export function Pricing() {
             <li>MIT license</li>
           </ul>
         </article>
-        <article className="price featured">
+        <article className="price featured glass">
           <h2>Team</h2>
           <p className="amount">Waitlist</p>
           <ul>

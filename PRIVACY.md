@@ -1,6 +1,6 @@
 # Privacy
 
-AM Prayer is a local program. It reads coding-agent session files already stored on the machine and git metadata from the repositories those sessions name.
+am-prayer is a local program. It reads coding-agent session files already stored on the machine and git metadata from the repositories those sessions name.
 
 ## What the CLI reads
 
@@ -11,13 +11,13 @@ The instant `--timeline` path does not call a model.
 
 ## Prayer of the day
 
-While a TUI briefing is running, AM Prayer requests `GET /api/prayer/today` from `PRAYER_API_URL` (default `http://localhost:5173`). That request asks only for the day's prayer. It does not send session transcripts, git metadata, or briefing text. If the prayer API is unreachable, the TUI shows a spinner instead.
+While a TUI briefing is running, am-prayer requests `GET /api/prayer/today` from `PRAYER_API_URL` (default `http://localhost:5173`). That request asks only for the day's prayer. It does not send session transcripts, git metadata, or briefing text. If the prayer API is unreachable, the TUI shows a spinner instead.
 
 ## AI briefings
 
-When you request an AI briefing, AM Prayer uses the provider and authentication route you configured. The default is a local Codex subscription CLI through `@di-framework/ai`. That provider receives the briefing prompt and the tool results the recovery agent requests, including session excerpts and git status. Review that provider's terms the same way you do when you use the agent directly.
+When you request an AI briefing, am-prayer uses the provider and authentication route you configured. The default is a local Codex subscription CLI through `@di-framework/ai`. That provider receives the briefing prompt and the tool results the recovery agent requests, including session excerpts and git status. Review that provider's terms the same way you do when you use the agent directly.
 
-AM Prayer does not operate a hosted transcript store.
+am-prayer does not operate a hosted transcript store.
 
 ## Marketing site
 

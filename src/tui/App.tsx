@@ -388,7 +388,7 @@ export function MorningBriefingApp({
         alignItems="center"
       >
         <text fg="#F0F6FC">
-          <strong>AM PRAYER</strong>{" "}
+          <strong>am-prayer</strong>{" "}
           <span fg="#8B949E">
             · {projects.length} proj · {filteredSessions.length} sess ·{" "}
           </span>

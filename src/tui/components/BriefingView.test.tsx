@@ -105,7 +105,7 @@ describe("BriefingView wait screen", () => {
     expect(errorFrame).toContain("subscription CLI unavailable");
 
     const idleFrame = await renderBriefing({});
-    expect(idleFrame).toContain("Press [b] to run a full AM Prayer briefing");
+    expect(idleFrame).toContain("Press [b] to run a full am-prayer briefing");
 
     const overflowFrame = await renderBriefing({
       activeBriefing: briefing,
