@@ -11,7 +11,7 @@ The instant `--timeline` path does not call a model.
 
 ## Prayer of the day
 
-While a TUI briefing is running, am-prayer requests `GET /api/prayer/today` from `PRAYER_API_URL` (default `http://localhost:5173`). That request asks only for the day's prayer. It does not send session transcripts, git metadata, or briefing text. If the prayer API is unreachable, the TUI shows a spinner instead.
+While a TUI briefing is running, am-prayer requests `GET /api/prayer/today` from `PRAYER_API_URL` (default `https://prayer.geoffsee.com`). That request asks only for the day's prayer. It does not send session transcripts, git metadata, or briefing text. If the prayer API is unreachable, the TUI shows a spinner instead.
 
 ## AI briefings
 

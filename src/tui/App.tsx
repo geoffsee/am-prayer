@@ -12,7 +12,7 @@ import {
 } from "./briefing-agent.ts";
 import { startIsolatedBriefing, type IsolatedBriefingHandle } from "./briefing-worker.ts";
 import { BriefingView } from "./components/BriefingView.tsx";
-import { fetchPrayerOfTheDay, type PrayerOfTheDay } from "./prayer-client.ts";
+import { fetchPrayerOfTheDay, withPrayerWait, type PrayerOfTheDay } from "./prayer-client.ts";
 import { ExplorerView } from "./components/ExplorerView.tsx";
 import { TimelineModal } from "./components/TimelineModal.tsx";
 import { agentColor, copyToClipboard, wrapLines } from "./format.ts";
@@ -250,7 +250,15 @@ export function MorningBriefingApp({
   const modalContentWidth = Math.max(36, modalWidth - 6);
   const modalViewportHeight = Math.max(6, modalHeight - 8);
   const modalText = timelineAiText ?? quickTimelineText;
-  const modalLines = useMemo(() => wrapLines(modalText, modalContentWidth), [modalText, modalContentWidth]);
+  const modalLines = useMemo(
+    () => withPrayerWait(wrapLines(modalText, modalContentWidth), prayer, timelineLoading, modalContentWidth),
+    [modalText, modalContentWidth, prayer, timelineLoading]
+  );
+
+  // The prayer block comes and goes with the loading state, so a stale offset would point at the wrong lines.
+  useEffect(() => {
+    setModalScroll(0);
+  }, [timelineLoading]);
 
   const briefingWrapWidth = Math.max(40, width - 6);
   const briefingLines = useMemo(

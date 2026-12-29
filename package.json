@@ -1,6 +1,6 @@
 {
   "name": "am-prayer",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "description": "Local-first continuity for people who code with many agents. Carry session history and live git state forward so the next sitting continues the same thread.",
   "license": "MIT",
   "type": "module",

@@ -1,6 +1,6 @@
 import { wrapLines } from "./format.ts";
 
-export const DEFAULT_PRAYER_API_URL = "http://localhost:5173";
+export const DEFAULT_PRAYER_API_URL = "https://prayer.geoffsee.com";
 export const PRAYER_FETCH_TIMEOUT_MS = 2500;
 
 export interface PrayerOfTheDay {
@@ -71,4 +71,15 @@ export function formatPrayerWait(prayer: PrayerOfTheDay, width: number): string[
     "",
     ...wrapLines(prayer.application, width),
   ];
+}
+
+/** Lines for the startup timeline modal: the prayer leads while the AI timeline is still synthesizing. */
+export function withPrayerWait(
+  lines: string[],
+  prayer: PrayerOfTheDay | null,
+  loading: boolean,
+  width: number
+): string[] {
+  if (!loading || !prayer) return lines;
+  return [...formatPrayerWait(prayer, width), "", ...lines];
 }

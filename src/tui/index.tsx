@@ -67,7 +67,7 @@ Options:
   -h, --help            Show this help message
 
 Environment:
-  PRAYER_API_URL        Base URL for GET /api/prayer/today (default: http://localhost:5173)
+  PRAYER_API_URL        Base URL for GET /api/prayer/today (default: https://prayer.geoffsee.com)
                         Shown in the TUI while a briefing is running. If the request fails,
                         the wait screen shows a spinner instead.
 

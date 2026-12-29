@@ -13,7 +13,7 @@ Claude Code, Codex, Cursor, Factory Droid, Antigravity, Grok, Junie, and Hermes 
 - Session transcripts stay on your machine.
 - The instant timeline needs no model call.
 - AI briefings reuse a coding-agent subscription you already have, defaulting to `codex:subscription`.
-- While a TUI briefing is running, am-prayer shows the prayer of the day from `PRAYER_API_URL` (`GET /api/prayer/today`, default `http://localhost:5173`). If that request fails, the wait screen shows a spinner until the brief is ready.
+- While a TUI briefing is running, am-prayer shows the prayer of the day from `PRAYER_API_URL` (`GET /api/prayer/today`, default `https://prayer.geoffsee.com`). If that request fails, the wait screen shows a spinner until the brief is ready.
 
 ## Install
 

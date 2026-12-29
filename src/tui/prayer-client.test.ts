@@ -3,6 +3,7 @@ import {
   DEFAULT_PRAYER_API_URL,
   fetchPrayerOfTheDay,
   formatPrayerWait,
+  withPrayerWait,
   parsePrayerOfTheDay,
   resolvePrayerApiUrl,
   type PrayerOfTheDay,
@@ -106,5 +107,15 @@ describe("prayer client", () => {
     expect(lines[1]).toBe("");
     expect(lines.join(" ")).toContain("work of our hands");
     expect(lines.join(" ")).toContain("lasting value");
+  });
+
+  test("leads the startup timeline with the prayer only while it is loading", () => {
+    const timeline = ["TIMELINE:", "- 08:00 PM · galaxy"];
+    const waiting = withPrayerWait(timeline, samplePrayer, true, 40);
+    expect(waiting[0]).toBe("Psalm 90:17  ·  The work of your hands");
+    expect(waiting.slice(-3)).toEqual(["", ...timeline]);
+
+    expect(withPrayerWait(timeline, samplePrayer, false, 40)).toBe(timeline);
+    expect(withPrayerWait(timeline, null, true, 40)).toBe(timeline);
   });
 });
